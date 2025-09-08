@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Airbnb Clone - Vacation Rentals, Cabins, Beach Houses, Unique Homes"
+    />
+    <title>Airbnb Clone</title>
+    <link rel="stylesheet" href="cs/css.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <!-- Main navigation row -->
+      <div class="main-nav-row">
+        <!-- LOGO -->
+        <div class="logo">
+          <img
+            src="img/logo/HD_Airbnb_Official_Logo_Brand_PNG_Image-removebg-preview.png"
+            alt="Airbnb logo"
+          />
+        </div>
+        
+        <!-- FILTER NAVIGATION -->
+        <div class="filter-nav">
+          <div class="filter-tabs">
+            <button class="filter-nav-btn active" data-filter="popular">Home</button>
+            <button class="filter-nav-btn" data-filter="beach">
+              Experience
+            </button>
+          </div>
+        </div>
+        
+        <!-- NAVIGATION RIGHT -->
+        <div class="nav-right">
+          <a href="#" class="host-link">Airbnb your home</a>
+          <button class="globe-button">
+            <i class="fa-solid fa-globe"></i>
+          </button>
+          <div class="profile-menu">
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Search bar row -->
+      <div class="search-row">
+        <div class="search-container">
+          <div class="search-bar">
+            <button class="search-option">Where <br><input type="text" placeholder="Search destination"></button>
+            <span class="search-divider"></span>
+            <button class="search-option">Check in <br> Add Date</button>
+            <span class="search-divider"></span>
+            <button class="search-option">Check out<br> Add Date</button>
+            <span class="search-divider"></span>
+            <button class="search-option-guests"> Who <br>Add Guest</button>
+            <button class="search-button">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-container">
+        <div class="search-bar-alt">
+          <button class="search-option">Any</button>
+          <span class="search-divider"></span>
+          <button class="search-option">Any week</button>
+          <span class="search-divider"></span>
+          <button class="search-option-guests">Any week</button>
+          <button class="search-button">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+      </div>
+
+      <section class="category-filters">
+        <div class="filter-container">
+          <!-- Category Slider -->
+          <div class="category-slider">
+            <div class="category-slider-wrapper">
+              <div class="category-item">
+                <img src="img/SVG ICON/hotel.png" alt="Trending" />
+                <span>Trending</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/tickets.png" alt="Amazing views" />
+                <span>Amazing views</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/hotel.png" alt="Trending" />
+                <span>Trending</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/tickets.png" alt="Amazing views" />
+                <span>Amazing views</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/hotel.png" alt="Trending" />
+                <span>Trending</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/tickets.png" alt="Amazing views" />
+                <span>Amazing views</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/hotel.png" alt="Trending" />
+                <span>Trending</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/hotel.png" alt="Trending" />
+                <span>Trending</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/tickets.png" alt="Amazing views" />
+                <span>Amazing views</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/hotel.png" alt="Trending" />
+                <span>Trending</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/tickets.png" alt="Amazing views" />
+                <span>Amazing views</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/hotel.png" alt="Trending" />
+                <span>Trending</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/tickets.png" alt="Amazing views" />
+                <span>Amazing views</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/hotel.png" alt="Trending" />
+                <span>Trending</span>
+              </div>
+              <div class="category-item">
+                <img src="img/SVG ICON/tickets.png" alt="Amazing views" />
+                <span>Amazing views</span>
+              </div>
+  
+              
+             
+            </div>
+            <button class="slider-nav prev-button">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="slider-nav next-button">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+  
+          <!-- Filter Button -->
+          <div class="filter-button-container">
+            <button class="filter-button">
+              <i class="fa-solid fa-sliders"></i>
+              <span>Filters</span>
+            </button>
+          </div>
+  
+          <!-- Price Toggle -->
+          <div class="price-display-toggle">
+            <button class="filter-button1">
+              <img src="img/SVG ICON/coupon.png" alt="Price tag" />
+              <span>Display total price</span>
+            </button>
+          </div>
+        </div>
+  
+        
+      </section>
+    </header>
+
+   
+
+    <!-- Property Listings Section -->
+    <section class="home-section">
+      <div class="Show-Map">
+        <button class="Show-Map-btn">Show Map <i class="fa-solid fa-map"></i></button>
+      </div>
+     
+      <div class="home-row">
+       
+        <!-- Property 1 -->
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/3811ae45-fb1f-44e2-aa84-6ab1c7e7e082.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/625ad897-5dfd-4043-9e8f-c93887fa881b.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/ba790f82-3fff-430b-9126-730c3e18f370.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/c8b2044d-66ad-4589-86ca-41986b090eef.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/c8de5106-11f6-4113-9f1b-24bf52d8e118.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/0f1726cd-75a4-474c-9cd8-1bae8ea241d0.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/24b9bf76-a9c3-411e-a00d-729bb5df098d.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/66aa7633-383a-4e7d-b355-9b06b4ffb919.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/bdf8382e-6482-4451-9ea8-103f9ad86205.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/e3e5e3cf-9273-411b-a121-e8d6f2a6349d.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/2108b5da-cc2c-4ebb-971b-05b6e175e14f.webp"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/36b1e08e-b91a-464d-bfe5-a8f215dd3b59.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/7eafc903-96eb-4d5b-9965-8e82c11c8226.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/a402fede-9f79-4ff7-898d-0ac128792bf2.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/f5927ea7-8a8c-4d8f-b8ac-f1bbdcf01c6e.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/0dedcab2-8e2d-4aa9-9209-41abaa775b26.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/4f853330-a5ba-4cfa-be1d-50b04bf364a5.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/5d19481e-59be-49ab-a820-4af2ef1052aa.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/d7d5dedb-34ed-4951-b386-611c3718c120.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/e378d496-36e9-44f2-8e40-f481ad067d01.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/3811ae45-fb1f-44e2-aa84-6ab1c7e7e082.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/625ad897-5dfd-4043-9e8f-c93887fa881b.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/ba790f82-3fff-430b-9126-730c3e18f370.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/c8b2044d-66ad-4589-86ca-41986b090eef.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/Slide1/c8de5106-11f6-4113-9f1b-24bf52d8e118.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/0f1726cd-75a4-474c-9cd8-1bae8ea241d0.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/24b9bf76-a9c3-411e-a00d-729bb5df098d.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/66aa7633-383a-4e7d-b355-9b06b4ffb919.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/bdf8382e-6482-4451-9ea8-103f9ad86205.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 2/e3e5e3cf-9273-411b-a121-e8d6f2a6349d.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/2108b5da-cc2c-4ebb-971b-05b6e175e14f.webp"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/36b1e08e-b91a-464d-bfe5-a8f215dd3b59.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/7eafc903-96eb-4d5b-9965-8e82c11c8226.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/a402fede-9f79-4ff7-898d-0ac128792bf2.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 3/f5927ea7-8a8c-4d8f-b8ac-f1bbdcf01c6e.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/0dedcab2-8e2d-4aa9-9209-41abaa775b26.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/4f853330-a5ba-4cfa-be1d-50b04bf364a5.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/5d19481e-59be-49ab-a820-4af2ef1052aa.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/d7d5dedb-34ed-4951-b386-611c3718c120.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/e378d496-36e9-44f2-8e40-f481ad067d01.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/0dedcab2-8e2d-4aa9-9209-41abaa775b26.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/4f853330-a5ba-4cfa-be1d-50b04bf364a5.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/5d19481e-59be-49ab-a820-4af2ef1052aa.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/d7d5dedb-34ed-4951-b386-611c3718c120.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/e378d496-36e9-44f2-8e40-f481ad067d01.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+
+        
+        <div class="home-col">
+          <div class="wishlist-icon">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/0dedcab2-8e2d-4aa9-9209-41abaa775b26.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/4f853330-a5ba-4cfa-be1d-50b04bf364a5.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/5d19481e-59be-49ab-a820-4af2ef1052aa.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/d7d5dedb-34ed-4951-b386-611c3718c120.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+              <div class="swiper-slide">
+                <img
+                  src="img/slide 4/e378d496-36e9-44f2-8e40-f481ad067d01.avif"
+                  alt="Property in Novalja"
+                />
+              </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+          <div class="home-text">
+            <h3>Novalja, Croatia</h3>
+            <div class="rating">
+              <i class="fa-solid fa-star"></i>
+              <span>4.96</span>
+            </div>
+          </div>
+          <div class="home-text1">
+            <h3>Hosted by Marina</h3>
+            <h3>Apr 9-14</h3>
+            <h3><span>$2,915</span> total</h3>
+          </div>
+        </div>
+       
+      </div>
+
+     
+      <div class="view-more">
+        <h2>Continue exploring amazing pools</h2>
+        <button class="view-more-btn">Show More</button>
+      </div>
+    </section>
+
+    <section class="travel-inspiration">
+      <h2 class="section-title">Inspiration for future getaways</h2>
+
+      <div class="filter-item">
+        <!-- Popular filters row -->
+        <div class="filter-categories">
+          <button class="filter-btn active" data-filter="popular">
+            Popular
+          </button>
+          <button class="filter-btn" data-filter="beach">Beach</button>
+          <button class="filter-btn" data-filter="mountains">Mountains</button>
+          <button class="filter-btn" data-filter="cities">Cities</button>
+          <button class="filter-btn" data-filter="cultural">Cultural</button>
+          <button class="filter-btn" data-filter="adventure">Adventure</button>
+          <button class="filter-btn" data-filter="relaxation">
+            Relaxation
+          </button>
+        </div>
+
+        <!-- Destination grid -->
+        <div class="destinations-grid">
+          <div
+            class="destination-card popular beach"
+            data-category="popular beach"
+          >
+            
+            <h3>Bali, Indonesia</h3>
+            <p>Tropical paradise with stunning beaches</p>
+          </div>
+
+          <div
+            class="destination-card popular cities"
+            data-category="popular cities"
+          >
+           
+            <h3>Paris, France</h3>
+            <p>City of lights and romance</p>
+          </div>
+
+          <div
+            class="destination-card mountains adventure"
+            data-category="mountains adventure"
+          >
+            
+            <h3>Swiss Alps</h3>
+            <p>Majestic mountains and scenic views</p>
+          </div>
+
+          <div class="destination-card cultural" data-category="cultural">
+            <h3>Kyoto, Japan</h3>
+            <p>Ancient temples and traditional culture</p>
+          </div>
+
+          <div
+            class="destination-card popular cities"
+            data-category="popular cities"
+          >
+            <h3>New York City, USA</h3>
+            <p>The city that never sleeps</p>
+          </div>
+
+          <div
+            class="destination-card popular beach relaxation"
+            data-category="popular beach relaxation"
+          >
+      
+            <h3>Santorini, Greece</h3>
+            <p>Stunning white and blue landscapes</p>
+          </div>
+
+          <div class="destination-card adventure" data-category="adventure">
+           
+            <h3>Amazon, Brazil</h3>
+            <p>Adventure in the world's largest rainforest</p>
+          </div>
+
+          <div class="destination-card cultural" data-category="cultural">
+            <h3>Marrakech, Morocco</h3>
+            <p>Colorful markets and rich history</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer">
+      <div class="footer-content">
+        <div class="footer-content-col">
+          <button class="content-col btn">Popular</button>
+          <button class="content-col btn">Beach</button>
+          <button class="content-col btn">Mountains</button>
+          <button class="content-col btn">Cities</button>
+          <button class="content-col btn">Cultural</button>
+          <button class="content-col btn">Adventure</button>
+          <button class="content-col btn">Relaxation</button>
+        </div>
+
+        <div class="footer-content-col">
+          <button class="content-col btn">Popular</button>
+          <button class="content-col btn">Beach</button>
+          <button class="content-col btn">Mountains</button>
+          <button class="content-col btn">Cities</button>
+          <button class="content-col btn">Cultural</button>
+          <button class="content-col btn">Adventure</button>
+          <button class="content-col btn">Relaxation</button>
+        </div>
+
+        <div class="footer-content-col">
+          <button class="content-col btn">Popular</button>
+          <button class="content-col btn">Beach</button>
+          <button class="content-col btn">Mountains</button>
+          <button class="content-col btn">Cities</button>
+          <button class="content-col btn">Cultural</button>
+          <button class="content-col btn">Adventure</button>
+          <button class="content-col btn">Relaxation</button>
+        </div>
+      </div>
+
+      
+    </section>
+
+    <section class="footer-bottom">
+      <p>
+        &copy; 2025 Airbnb, Inc. · <a href="#" class="footer-link">Terms</a> ·
+        <a href="#" class="footer-link">Sitemap</a> ·
+        <a href="#" class="footer-link">Privacy</a> ·
+        <a href="#" class="footer-link">Your Privacy Choices</a>
+      </p>
+
+      <div class="footer-bottom-logo">
+        <button class="currency-button">
+          <i class="fa-solid fa-globe"></i>
+          <span>English(US)</span>
+        </button>
+        <button class="currency-button">
+          <i class="fas fa-dollar-sign"></i>
+          <span>USD</span>
+        </button>
+
+        <div class="social-link">
+          <a href="#" class="social-icon">
+            <i class="fa-brands fa-facebook"></i>
+          </a>
+          <a href="#" class="social-icon">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="#" class="social-icon">
+            <i class="fa-brands fa-twitter"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/js.js"></script>
+  </body>
+</html>

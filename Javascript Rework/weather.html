@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="cs/weather.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="container">
+      <div class="container-details hidden">
+        <div class="details">
+          <h1 id="cityname">Loading...</h1>
+          <p id="date"></p>
+        </div>
+        <div class="maindetails">
+          <div class="temp">
+            <h1 id="temp">--°C</h1>
+            <p id="Weather">--</p>
+          </div>
+          <div class="icon">
+            <img
+              id="weather-icon"
+              src="https://cdn-icons-png.flaticon.com/512/414/414927.png"
+              alt="Weather Icon"
+            />
+          </div>
+        </div>
+        <div class="minidetails">
+          <div class="wind">
+            <i class="fa-solid fa-wind"></i>
+            <p id="wind">--</p>
+            <h4>Wind</h4>
+          </div>
+          <div class="humidity">
+            <i class="fa-solid fa-droplet"></i>
+            <p id="humidity">--</p>
+            <h4>Humidity</h4>
+          </div>
+          <div class="pressure">
+            <i class="fa-solid fa-cloud-rain"></i>
+            <p id="pressure">--</p>
+            <h4>Pressure</h4>
+          </div>
+        </div>
+
+        <h1><i class="fa-solid fa-clock-rotate-left"></i> Hourly Update</h1>
+
+        <div class="forecast">
+          <div class="forecast-item">
+            <h3 class="time">---</h3>
+            <img
+              class="icon"
+              src="https://cdn-icons-png.flaticon.com/512/414/414927.png"
+              alt="Weather Icon"
+            />
+            <p class="temp">--°C</p>
+            <h4 class="des">--</h4>
+          </div>
+          <div class="forecast-item">
+            <h3 class="time">---</h3>
+            <img
+              class="icon"
+              src="https://cdn-icons-png.flaticon.com/512/414/414927.png"
+              alt="Weather Icon"
+            />
+            <p class="temp">--°C</p>
+            <h4 class="des">--</h4>
+          </div>
+          <div class="forecast-item">
+            <h3 class="time">---</h3>
+            <img
+              class="icon"
+              src="https://cdn-icons-png.flaticon.com/512/414/414927.png"
+              alt="Weather Icon"
+            />
+            <p class="temp">--°C</p>
+            <h4 class="des">--</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="home">
+        <button id="home"><i class="fa-solid fa-house"></i></button>
+        <button id="search-btn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button><i class="fa-solid fa-bell"></i></button>
+        <button><i class="fa-solid fa-bars"></i></button>
+      </div>
+
+      <div class="search hidden" id="search-box">
+        <input
+          type="text"
+          placeholder="Search for a city..."
+          id="search-input"
+        />
+        <button id="search-button">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+    </section>
+
+    <script type="module" src="main.js" defer></script>
+  </body>
+</html>

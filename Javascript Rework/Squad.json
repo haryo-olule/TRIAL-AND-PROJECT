@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Mbappé",
+    "position": "Forward",
+    "goals": 27,
+    "clubsPlayed": ["AS Monaco", "PSG", "Real Madrid"]
+  },
+  {
+    "name": "Haaland",
+    "position": "Striker",
+    "goals": 36,
+    "clubsPlayed": ["Molde", "RB Salzburg", "Dortmund", "Man City"]
+  },
+  {
+    "name": "Vinícius Júnior",
+    "position": "Winger",
+    "goals": 18,
+    "clubsPlayed": ["Flamengo", "Real Madrid"]
+  },
+  {
+    "name": "Jude Bellingham",
+    "position": "Midfielder",
+    "goals": 15,
+    "clubsPlayed": ["Birmingham City", "Borussia Dortmund", "Real Madrid"]
+  },
+  {
+    "name": "Bukayo Saka",
+    "position": "Winger",
+    "goals": 14,
+    "clubsPlayed": ["Arsenal"]
+  }
+]

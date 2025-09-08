@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  border: none;
+  outline: none;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --text-color: #333333;
+  --main-color: #f0f0f0;
+  --accent-color: #007bff;
+  --correct-color: #28a745;
+  --wrong-color: #dc3545;
+  --background-gradient: linear-gradient(135deg, #f0f0f0, #d9d9d9);
+  --button-hover-color: #0056b3;
+}
+
+body {
+  background: var(--background-gradient);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+.review {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 600px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+
+.review__content {
+  margin-bottom: 20px;
+  display: flex;
+}
+.review-col {
+  display: none; /* Hide all review columns by default */
+}
+
+.review-col:first-child {
+  display: block; /* Display only the first review column */
+}
+
+#review-heading {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: var(--accent-color);
+}
+
+.review__text {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  color: var(--text-color);
+}
+
+.review__user {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.review__user-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--accent-color);
+}
+
+.review__user-name {
+  font-size: 1.1rem;
+  color: var(--text-color);
+}
+
+.review__navigation {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.review__navigation button {
+  background-color: var(--accent-color);
+  color: var(--text-color);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.review__navigation button:hover {
+  background-color: var(--button-hover-color);
+}
+
+

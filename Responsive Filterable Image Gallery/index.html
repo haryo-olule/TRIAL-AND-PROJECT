@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filterable Image Gallery</title>
+    <link rel="stylesheet" href="/Responsive Filterable Image Gallery/style.css" />
+  </head>
+  <body>
+    <div class="filter">
+      <div class="btn2" id="btn-btn">
+        <a href="#" onclick="filterProducts('headphone')">Headphones</a>
+        <a href="#" onclick="filterProducts('furniture')">Furniture</a>
+        <a href="#" onclick="filterProducts('book')">Books</a>
+        <a href="#" onclick="filterProducts('all')">All Filters</a>
+      </div>
+    </div>
+
+    <h1>Recommended Products</h1>
+
+    <div class="headphone-row">
+      <!-- Product 1 -->
+      <div class="headphone-col" id="headphone-col" data-category="headphone">
+        <img
+          src="/img/The_Best_Wireless_Headphones_for_Quality_Sound-removebg-preview.png"
+          alt="Sony WH-1000XM4 Over-Ear Noise-Cancelling Headphones"
+        />
+        <h1>Sony WH-1000XM4</h1>
+        <h2>$61.00</h2>
+        <p>2 in stock</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="btn3" id="btn-btn1">
+          <a href="#">Info</a>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="headphone-col" id="headphone-col1" data-category="headphone">
+        <img
+          src="/img/Sony_Headphones___Sony_Wh-1000xm4_Over-Ear_Noise_Cancelling_Headphones___Color__Black___Size__Os-removebg-preview.png"
+          alt="Sony WH-1000XM4 (Black)"
+        />
+        <h1>Sony WH-1000XM4 (Black)</h1>
+        <h2>$61.00</h2>
+        <p>2 in stock</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="btn3" id="btn-btn">
+          <a href="#">Info</a>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="headphone-col" id="headphone-col2" data-category="headphone">
+        <img
+          src="/img/Headphone_Professional_Sony_WH-1000XM5-removebg-preview.png"
+          alt="Sony WH-1000XM5 Professional Over-Ear Headphones"
+        />
+        <h1>Sony WH-1000XM5</h1>
+        <h2>$61.00</h2>
+        <p>2 in stock</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="btn3" id="btn-btn">
+          <a href="#">Info</a>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="headphone-col" data-category="furniture">
+        <img src="/img/Furniture_Sample.png" alt="Furniture Item" />
+        <h1>Modern Chair</h1>
+        <h2>$45.00</h2>
+        <p>5 in stock</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="btn3" id="btn-btn">
+          <a href="#">Info</a>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="headphone-col" data-category="book">
+        <img src="/img/Book_Sample.png" alt="Book Cover" />
+        <h1>The Great Book</h1>
+        <h2>$12.00</h2>
+        <p>10 in stock</p>
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+          <i class="fa-solid fa-star"></i>
+        </div>
+        <div class="btn3" id="btn-btn">
+          <a href="#">Info</a>
+        </div>
+      </div>
+    </div>
+
+    <script src="/Responsive Filterable Image Gallery/script.js"></script>
+  </body>
+</html>
